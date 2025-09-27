@@ -282,6 +282,31 @@ For support and questions:
 - AngularJS for frontend functionality
 - All game providers for their APIs
 
+## 🌐 Repository Information
+
+- **GitHub Repository**: https://github.com/Malaviya24/casino-demo
+- **Issues & Support**: https://github.com/Malaviya24/casino-demo/issues
+- **Discussions**: https://github.com/Malaviya24/casino-demo/discussions
+
+## 📁 Project Structure
+
+```
+casino-demo/
+├── app/                    # Laravel application logic
+├── config/                 # Configuration files
+├── database/               # Migrations and seeds
+├── public/                 # Web-accessible files
+│   ├── frontend/           # Frontend themes
+│   │   ├── Tropicoblack/   # Dark casino theme (Active)
+│   │   ├── Default/        # Default theme
+│   │   └── Woocasino/      # Alternative theme
+│   └── games/              # Game assets
+├── PTWebSocket/            # Real-time gaming server
+├── resources/views/        # Blade templates
+├── routes/                 # Application routes
+└── storage/                # File storage
+```
+
 ---
 
 **Made with ❤️ for the gaming community**
