@@ -1,0 +1,5 @@
+INSERT INTO `w_shops` (`id`, `name`, `balance`, `frontend`, `password`, `currency`, `percent`, `max_win`, `shop_limit`, `is_blocked`, `access`, `country`, `os`, `device`, `orderby`, `user_id`, `pending`, `rules_terms_and_conditions`, `rules_privacy_policy`, `rules_general_bonus_policy`, `rules_why_bitcoin`, `rules_responsible_gaming`, `happyhours_active`, `progress_active`, `invite_active`, `welcome_bonuses_active`, `sms_bonuses_active`, `wheelfortune_active`) VALUES
+(6, 'Shop1', '10000.0000', 'Default', '123456', 'USD', 90, 100, 200, 0, 0, NULL, NULL, NULL, 'RTP', 48, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1),
+(7, 'Shop2', '10000.0000', 'Default', '1234567', 'USD', 90, 1000, 100, 0, 0, NULL, NULL, NULL, 'RTP', 59, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1),
+(9, 'Shop3', '10000.0000', 'Default', '12345678', 'USD', 90, 100, 200, 0, 0, NULL, NULL, NULL, 'RTP', 68, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1),
+(8, 'Shop4', '10000.0000', 'Default', '123456789', 'USD', 90, 200, 200, 0, 0, NULL, NULL, NULL, 'RTP', 61, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1);

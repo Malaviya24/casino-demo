@@ -1,0 +1,2 @@
+INSERT INTO `w_atm` (`id`, `shop_id`, `atm_name`, `atm_in`, `atm_out`, `atm_recycle`, `atm_rec_5`, `atm_rec_10`, `atm_rec_20`, `atm_rec_50`, `atm_rec_100`, `atm_rec_200`, `api_key_id`, `atm_status`) VALUES
+(14, 1, '1828051346', 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 'active');
